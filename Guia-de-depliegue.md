@@ -264,7 +264,7 @@ flutter run -d <device_id> --release
 
 ## Despliegue en Web
 
-Para el enotrno Web debemos:
+Para el entorno Web debemos:
 
 Ejecuta el comando: 
 
