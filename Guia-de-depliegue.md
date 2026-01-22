@@ -1,4 +1,3 @@
-# Guía de Despliegue - App Bar
 
 ## Tabla de Contenidos
 
