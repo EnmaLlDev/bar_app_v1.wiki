@@ -1,4 +1,3 @@
-#Feedback
 
 ## Disclaimer
 En el feedback deberá haber comentarios sobre la documentación generada.  
