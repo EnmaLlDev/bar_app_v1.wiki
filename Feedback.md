@@ -4,7 +4,10 @@ En el feedback deberá haber comentarios sobre la documentación generada.
 Los comentarios serán constructivos, de manera que ayuden a mejorar, buscamos un feedback del que todos podamos aprender.
 
 ---
-https://github.com/pablobarreiro131/T4_1.git 
+
+## 1. Feedback
+
+### https://github.com/pablobarreiro131/T4_1.git 
 
 Punto 1. Creación repositorio en Github  
 
@@ -16,3 +19,4 @@ Punto 4 .Manual de usuario.
 
 Punto 5 . Crear guía de despliegue.
 
+---
